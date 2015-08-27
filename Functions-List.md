@@ -25,3 +25,12 @@ _EXAMPLE:_ MemLib.writeMemory("godMode", codeFile, "int", "1");
 
 **ThreadStartClient(object obj)**
 - An experimental function that creates a pipe between your program and the opened process to communicate through. This is used to trigger injected functions. Not for beginners.
+
+**string LoadCode(string name, string file)**
+- Read the value in the .ini code file. So, for example if your code file has SomeLabel=SomeCode
+
+    MemLib.LoadCode("SomeLabel", Application.StartupPath + @"\codes.ini");
+
+Would return:
+
+    SomeCode
