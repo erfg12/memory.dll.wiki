@@ -7,6 +7,9 @@
 **string readString(string code, string file)**
 - Read a string value.
 
+string readPString(UIntPtr address, string code, string file)
+- Read a string value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
+
 **int readInt(string code, string file)**
 - Read an integer value.
 
@@ -37,3 +40,4 @@ _Example of a uint:_ 0 to 4294967295
 
 **int readPByte(UIntPtr address, string code, string file)**
 - Read a 1 byte value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
+
