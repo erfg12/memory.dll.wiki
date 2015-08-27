@@ -3,7 +3,7 @@
 
 _EXAMPLE:_ getProcIDFromName("iw4sp");
 
-**void OpenGameProcess(int procID)**
+**bool OpenGameProcess(int procID)**
 - Open a program's process by the process ID. Use getProcIDFromName to help find this as process IDs change.
 
 **string RemoveSpecialCharacters(string str)**
