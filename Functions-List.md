@@ -1,16 +1,16 @@
-**getProcIDFromName(string name)**
+**int getProcIDFromName(string name)**
 - Find a program's process ID via a name. Use task manager to find this.
 
 _EXAMPLE:_ getProcIDFromName("iw4sp");
 
-**OpenGameProcess(int procID)**
+**void OpenGameProcess(int procID)**
 - Open a program's process by the process ID. Use getProcIDFromName to help find this as process IDs change.
 
-**RemoveSpecialCharacters(string str)**
+**string RemoveSpecialCharacters(string str)**
 - Removes anything from a string that is not a character or a number. This includes spaces!
 
-**writeMemory(string code, string file, string type, string write)**
-- Write to pointer/offset.
+**bool writeMemory(string code, string file, string type, string write)**
+- Write to pointer/offset. Returns false on failure, returns true on success.
 
 _EXAMPLE:_ MemLib.writeMemory("godMode", codeFile, "int", "1");
 
