@@ -41,3 +41,5 @@ _Example of a uint:_ 0 to 4294967295
 **int readPByte(UIntPtr address, string code, string file)**
 - Read a 1 byte value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
 
+**int readUIntPtr(UIntPtr code)**
+- Read an integer value from a pointer that is not stored in a file.
