@@ -14,8 +14,8 @@ _EXAMPLE:_ getProcIDFromName("iw4sp");
 
 _EXAMPLE:_ MemLib.writeMemory("godMode", codeFile, "int", "1");
 
-**readMemory**
-- Currently re-writing code for easier reading...
+**Read Memory**
+- There are lots of different functions to use to read memory. Use this wiki page https://github.com/erfg12/memory.dll/wiki/Read-Memory-Functions
 
 **InjectDLL(String strDLLName)**
 - Inject a dll file in to the process. Only used to trigger internal functions. Not for beginners.
