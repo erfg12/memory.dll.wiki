@@ -9,8 +9,8 @@ _EXAMPLE:_ getProcIDFromName("iw4sp");
 **void closeProcess()**
 - Triggers the CloseHandle function.
 
-**string RemoveSpecialCharacters(string str)**
-- Removes anything from a string that is not a character or a number. This includes spaces!
+**string sanitizeString(string str)**
+- Removes anything from a string that is not a character, number, space or ':'.
 
 **bool writeMemory(string code, string file, string type, string write)**
 - Write to pointer/offset. Returns false on failure, returns true on success.
