@@ -1,4 +1,4 @@
-Use Visual Studios .net to start on your Windows PC.
+Use Visual Studios .net to start on your Windows PC with the C# language.
 
 Create a new project (Windows Form Application, WPF Application or Console Application, etc).
 
