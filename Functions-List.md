@@ -4,7 +4,7 @@
 _EXAMPLE:_ getProcIDFromName("iw4sp");
 
 **bool OpenGameProcess(int procID)**
-- Open a program's process by the process ID. Use getProcIDFromName to help find this as process IDs change.
+- Open a program's process by the process ID. Use getProcIDFromName to help find this as process IDs change. Returns true if success, returns false on failure.
 
 **string RemoveSpecialCharacters(string str)**
 - Removes anything from a string that is not a character or a number. This includes spaces!
