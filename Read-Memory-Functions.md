@@ -7,7 +7,7 @@
 **string readString(string code, string file)**
 - Read a string value.
 
-string readPString(UIntPtr address, string code, string file)
+**string readPString(UIntPtr address, string code, string file)**
 - Read a string value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
 
 **int readInt(string code, string file)**
