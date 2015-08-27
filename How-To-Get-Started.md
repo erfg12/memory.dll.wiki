@@ -15,7 +15,7 @@ Inside your namespace > class brackets add the following. Replace codes.ini with
     public string codeFile = Application.StartupPath + @"\codes.ini";
     public Mem MemLib = new Mem();
 
-Now open the process for read/write using the following code in whichever function you want. If this is your first time using this dll and you want to test if it works, I recommend in the Form1_Load function.
+Now open the process for read/write using the following code in whichever function you want. If this is your first time using this dll and you want to test if it works, I recommend placing this in the Form1_Load function.
 
     getProcIDFromName("NAME_OF_PROCESS_HERE");
 
