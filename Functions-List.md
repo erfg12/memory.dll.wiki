@@ -10,7 +10,10 @@ _EXAMPLE:_ getProcIDFromName("iw4sp");
 - Triggers the CloseHandle function.
 
 **string sanitizeString(string str)**
-- Removes anything from a string that is not a character, number, space or ':'.
+- Removes anything from a string that is NOT between ASCII 32 and 126. See http://www.dotnetperls.com/ascii-table for ASCII numbers.
+
+**string CutString(string str)**
+- Does exactly what sanitizeString does but breaks off after it hits something not between ASCII 32 and 126. Good for strings that carry on for too long.
 
 **bool writeMemory(string code, string file, string type, string write)**
 - Write to pointer/offset. Returns false on failure, returns true on success.
