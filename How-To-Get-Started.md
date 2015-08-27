@@ -1,0 +1,35 @@
+Use Visual Studios .net to start on your Windows PC.
+
+Create a new project (Windows Form Application, WPF Application or Console Application, etc).
+
+Right click on the project, click Add > Reference... > Browse... (select memory.dll) > Press OK button.
+
+You should now see memory.dll in the refrences tree to the right on the Solution Explorer.
+
+Open the application's code view and add this to the very top of the code.
+
+    using Memory;
+
+Inside your namespace > class brackets add the following. Replace codes.ini with your own codes file name.
+
+    public string codeFile = Application.StartupPath + @"\codes.ini";
+    public Mem MemLib = new Mem();
+
+Now open the process for read/write using the following code in whichever function you want. If this is your first time using this dll and you want to test if it works, I recommend in the Form1_Load function.
+
+    getProcIDFromName("NAME_OF_PROCESS_HERE");
+
+    if (gameProcId != 0)
+    {
+    MemLib.OpenGameProcess(gameProcId);
+    }
+
+Now you can read or write to a specific memory pointer/offset using the external memory library.
+Example of how to write an integer of 1 to the godMode pointer in the codeFile.
+
+    MemLib.writeMemory("godMode", codeFile, "int", "1");
+
+Example of how to read an integer from memory's pointer/offset.
+
+    MemLib.readInt("noClip", codeFile);
+
