@@ -33,3 +33,7 @@ Example of how to read an integer from memory's pointer/offset.
 
     MemLib.readInt("noClip", codeFile);
 
+For more examples, please see the projects listed below.
+
+* https://github.com/erfg12/EQTrainer
+* https://github.com/erfg12/Game-Trainers
