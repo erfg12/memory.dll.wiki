@@ -3,7 +3,7 @@ Version 1.0.3 adds isString boolean to all functions. If this is set to TRUE, yo
 **int getProcIDFromName(string name)**
 - Find a program's process ID via a name. Use task manager to find this.
 
-_EXAMPLE:_ getProcIDFromName("iw4sp");
+_EXAMPLE:_ getProcIDFromName("iw4sp"); //dont include .exe
 
 **bool OpenGameProcess(int procID)**
 - Open a program's process by the process ID. Use getProcIDFromName to help find this as process IDs change. Returns true on success, returns false on failure.
