@@ -24,10 +24,10 @@ _EXAMPLE:_ getProcIDFromName("iw4sp"); //dont include .exe
 - Write to pointer/offset. Returns false on failure, returns true on success. Good for an array, like for a character's equipment inventory or something like that.
 
 > for (int i = 0; i < 40; i++)
-                            {
-                                int sNum = i * 6;
-                                MemLib.writeMove("item_slot1_qty", codeFile, "byte", "99", sNum);
-                            }
+>                            {
+>                                int sNum = i * 6;
+>                                MemLib.writeMove("item_slot1_qty", codeFile, "byte", "99", sNum);
+>                            }
 
 _EXAMPLE:_ MemLib.writeMemory("godMode", codeFile, "int", "1");
 
