@@ -20,6 +20,8 @@ _EXAMPLE:_ getProcIDFromName("iw4sp"); //dont include .exe
 **bool writeMemory(string code, string file, string type, string write, boolean isString)**
 - Write to pointer/offset. Returns false on failure, returns true on success.
 
+_EXAMPLE:_ MemLib.writeMemory("godMode", codeFile, "int", "1");
+
 **bool writeMove(string code, string file, string type, string write, int moveQty)**
 - Write to pointer/offset. Returns false on failure, returns true on success. Good for an array, like for a character's equipment inventory or something like that.
 
@@ -28,8 +30,6 @@ _EXAMPLE:_ getProcIDFromName("iw4sp"); //dont include .exe
 >                                int sNum = i * 6;
 >                                MemLib.writeMove("item_slot1_qty", codeFile, "byte", "99", sNum);
 >                            }
-
-_EXAMPLE:_ MemLib.writeMemory("godMode", codeFile, "int", "1");
 
 **Read Memory**
 - There are lots of different functions to use to read memory. Use this wiki page https://github.com/erfg12/memory.dll/wiki/Read-Memory-Functions
