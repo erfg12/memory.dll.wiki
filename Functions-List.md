@@ -20,6 +20,9 @@ _EXAMPLE:_ getProcIDFromName("iw4sp"); //dont include .exe
 **bool writeMemory(string code, string file, string type, string write, boolean isString)**
 - Write to pointer/offset. Returns false on failure, returns true on success.
 
+**bool writeMove(string code, string file, string type, string write, int moveQty)**
+- Write to pointer/offset. Returns false on failure, returns true on success. Good for an array, like for a character's equipment inventory or something like that.
+
 _EXAMPLE:_ MemLib.writeMemory("godMode", codeFile, "int", "1");
 
 **Read Memory**
