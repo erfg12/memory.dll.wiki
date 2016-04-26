@@ -2,7 +2,7 @@
 
 Base is the same thing as saying game.exe+0x00505CE4
 
-You can use modules, pointers and/or offsets in your codes.
+You can use modules, pointers and/or offsets in your codes. Here are some examples below.
 
 `[codes]`
 
