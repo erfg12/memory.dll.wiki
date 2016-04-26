@@ -3,7 +3,11 @@
 Base is the same thing as saying game.exe+0x00505CE4
 
 `[codes]`
+
 `EQMac_code=dpvs.dll+0x00028B90,0x3c`
+
 `EQUnderfoot_code=0x820428`
+
 `playerCurrentMP=0x905d00,0xc388,0x0004,0x11a8`
+
 `playerHeading=base+0x00505CE4,0x4C`
