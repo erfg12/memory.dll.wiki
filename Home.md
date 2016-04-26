@@ -6,4 +6,8 @@
 
 [Read Memory Functions](https://github.com/erfg12/memory.dll/wiki/Read-Memory-Functions)
 
+[Writing a code INI file](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file)
+
+[sigScan (AoB Scanning)](https://github.com/erfg12/memory.dll/wiki/sigScan-(AoB-Scanning))
+
 [Official Project Page](https://newagesoldier.com/memory-hacker/)
