@@ -8,6 +8,8 @@ To do a sigScan (AoB Scanning) in C# using Memory.dll we would use the following
 
 This would let us scan between addresses 0x00500000 and 0x00800000 looking for the above array of bytes.
 
+AoBScan will return our address of the scan location.
+
 In our INI file we would use this...
 
 `mySigScan=?? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05`
