@@ -41,7 +41,7 @@ If you are not using an ini file, here is another example of the same code:
 
     MemLib.readInt("0x00566666,0x74");
 
-If you are making an ini file to hold all your codes in, [https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file](use the INI example page).
+If you are making an ini file to hold all your codes in, [use the INI example page](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file).
 
 For more examples, please see the projects listed below.
 
