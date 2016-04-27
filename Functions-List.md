@@ -35,6 +35,7 @@ _EXAMPLE:_ MemLib.writeMemory("godMode", "int", "1", codeFile);
 `for (int i = 0; i < 40; i++)`
 
 `{`
+
 `int sNum = i * 6;`
 
 `MemLib.writeMove("item_slot1_qty", "byte", "99", sNum, codeFile);`
