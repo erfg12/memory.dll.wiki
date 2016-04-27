@@ -1,6 +1,6 @@
 ## IMPORTANT UPDATE
 **As of Version 1.1.0 "string file" is no longer required. You can substitute "string name" with your actual code.** 
-
+EXAMPLE: int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 
 ***
 
