@@ -1,6 +1,5 @@
-## IMPORTANT
-
-As of Version 1.1.0 "string file" is no longer required. You can substitute "string name" with your actual code. 
+## IMPORTANT UPDATE
+**As of Version 1.1.0 "string file" is no longer required. You can substitute "string name" with your actual code.** 
 
 **int getProcIDFromName(string name)**
 - Find a program's process ID via a name. Use task manager to find this.
