@@ -5,6 +5,7 @@ _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 
 ***
 
+To get a list of all the Read Memory functions, check out the [Read Memory Functions page](https://github.com/erfg12/memory.dll/wiki/Read-Memory-Functions)!
 
 **int getProcIDFromName(string name)**
 - Find a program's process ID via a name. Use task manager to find this.
