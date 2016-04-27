@@ -10,7 +10,7 @@ Open the application's code view and add this to the very top of the code.
 
     using Memory;
 
-Inside your namespace > class brackets add the following. Replace codes.ini with your own codes file name.
+Inside your namespace > class brackets add the following. Replace codes.ini with your own codes file name. If you don't want to read your codes from a .ini file you do not have to create the codeFile string.
 
     public string codeFile = Application.StartupPath + @"\codes.ini";
     public Mem MemLib = new Mem();
@@ -27,11 +27,21 @@ Now open the process for read/write using the following code in whichever functi
 Now you can read or write to a specific memory pointer/offset using the external memory library.
 Example of how to write an integer of 1 to the godMode pointer in the codeFile.
 
-    MemLib.writeMemory("godMode", codeFile, "int", "1");
+    MemLib.writeMemory("godMode", "int", "1", codeFile);
+
+If you are not using an ini file, here is another example of the same code:
+
+    MemLib.writeMemory("0x00564358,0x78,0x86", "int", "1");
 
 Example of how to read an integer from memory's pointer/offset.
 
     MemLib.readInt("noClip", codeFile);
+
+If you are not using an ini file, here is another example of the same code:
+
+    MemLib.readInt("0x00566666,0x74");
+
+If you are making an ini file to hold all your codes in, [https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file](use the INI example page).
 
 For more examples, please see the projects listed below.
 
