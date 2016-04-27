@@ -1,4 +1,9 @@
-Version 1.0.3 adds isString boolean to all functions. If this is set to TRUE, you can substitute file for a code string.
+## IMPORTANT UPDATE
+**As of Version 1.1.0 "string file" is no longer required. You can substitute "string name" with your actual code.** 
+
+_EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
+
+***
 
 **float readFloat(string code, string file)**
 - Read a float value. This can be a decimal or double too.
