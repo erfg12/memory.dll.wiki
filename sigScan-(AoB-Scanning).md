@@ -13,3 +13,5 @@ AoBScan will return the address of the found scan location.
 In our INI file we would use this...
 
 `mySigScan=?? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05`
+
+The actual function is `IntPtr AoBScan(int min, int length, string code, string file)`
