@@ -8,6 +8,8 @@
 
 [Writing a code INI file](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file)
 
+[How to List Modules](https://github.com/erfg12/memory.dll/wiki/List-Modules)
+
 [sigScan (AoB Scanning)](https://github.com/erfg12/memory.dll/wiki/sigScan-(AoB-Scanning))
 
 
