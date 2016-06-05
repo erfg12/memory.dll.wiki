@@ -1,6 +1,6 @@
 If you want to list all the modules available in the game, here is some example code.
 
-The modules are stored in `modules(key, value);`
+The modules are stored in `modules(key, value);` dictionary.
 
     StringBuilder sb = new StringBuilder();
     foreach (var item in MemLib.modules)
