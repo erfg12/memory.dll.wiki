@@ -23,5 +23,7 @@ The actual function is `IntPtr AoBScan(int min, int length, string code, string 
 ## Complete Code Example
 
 `IntPtr myAddress = MemLib.AoBScan(0x03245000, 0x500, "?? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05");
+
 float myValue = readFloat (myAddress.ToString("x8"));
+
 MessageBox.Show(myValue.ToString());`
