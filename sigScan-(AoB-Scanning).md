@@ -14,7 +14,7 @@ This would let us scan between addresses 0x00500000 and 0x00800000 looking for t
 
 AoBScan will return the address of the found scan location.
 
-In our INI file we would use this...
+If you plan on using an ini file, our INI file code would look like this...
 
 `mySigScan=?? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05`
 
