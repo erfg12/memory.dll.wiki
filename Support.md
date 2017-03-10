@@ -1,7 +1,1 @@
-If you have questions, please use any one of the following:
-
-twitter: @erfg12
-
-facebook: http://facebook.com/NewAgeProgrammer
-
-email: jake<at>newagesoldier.com
+If you have questions, please join our Discord chat channel: https://discord.gg/YCkkWah
