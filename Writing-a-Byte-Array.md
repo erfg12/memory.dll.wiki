@@ -1,4 +1,4 @@
-This for loop below will write an array of 0xFF (255) 17 bytes long.
+This "for loop" below will write an array of 0xFF (255) 17 bytes long.
 
     for (int i = 0; i < 17; i++)
     {
