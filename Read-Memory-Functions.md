@@ -5,6 +5,9 @@ _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 
 ***
 
+**long readLong(string code, string file = "")**
+- Read a long value. Used for 64 bit long values.
+
 **float readFloat(string code, string file)**
 - Read a float value. This can be a decimal or double too.
 
