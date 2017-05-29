@@ -24,6 +24,7 @@ _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 
 **IntPtr moveAddress(string name, string path, int move)**
 - Get address and move distance from starting address.
+
 _EXAMPLE:_ Write integer 1, to 8 different addresses, 250 bytes apart.
 
         for (i = 0; i < (8*250); i+=250){
