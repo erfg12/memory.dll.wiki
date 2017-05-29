@@ -8,7 +8,7 @@ _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 **int getProcIDFromName(string name)**
 - Find a program's process ID via a name. Use task manager to find this.
 
-_EXAMPLE:_ getProcIDFromName("iw4sp"); //dont include .exe
+        getProcIDFromName("iw4sp"); //dont include .exe
 
 **bool OpenGameProcess(int procID)**
 - Open a program's process by the process ID. Use getProcIDFromName to help find this as process IDs change. Returns true on success, returns false on failure.
@@ -22,23 +22,30 @@ _EXAMPLE:_ getProcIDFromName("iw4sp"); //dont include .exe
 **string CutString(string str)**
 - Does exactly what sanitizeString does but breaks off after it hits something not between ASCII 32 and 126. Good for strings that carry on for too long.
 
+**IntPtr moveAddress(string name, string path, int move)**
+- Get address and move distance from starting address.
+_EXAMPLE:_ Write integer 1, to 8 different addresses, 250 bytes apart.
+
+        for (i = 0; i < (8*250); i+=250){
+            IntPtr writeHere = MemLib.moveAddress("test", codeFile, i);
+            MemLib.writeMemory(writeHere.ToString("X"), "int", "1");
+        }
+
 **bool writeMemory(string code, string type, string write, string file)**
 - Write to pointer/offset. Returns false on failure, returns true on success.
 
-_EXAMPLE:_ MemLib.writeMemory("godMode", "int", "1", codeFile);
+_TYPES:_ float, int, byte, long, string.
+
+        MemLib.writeMemory("godMode", "int", "1", codeFile);
 
 **bool writeMove(string code, string type, string write, int moveQty, string file)**
 - Write to pointer/offset. Returns false on failure, returns true on success. Good for an array, like for a character's equipment inventory or something like that.
 
-    for (int i = 0; i < 40; i++)
-
-    {
-
-    int sNum = i * 6;
-
-    MemLib.writeMove("item_slot1_qty", "byte", "99", sNum, codeFile);
-
-    }
+        for (int i = 0; i < 40; i++)
+        {
+            int sNum = i * 6;
+            MemLib.writeMove("item_slot1_qty", "byte", "99", sNum, codeFile);
+        }
 
 **Read Memory**
 - There are lots of different functions to use to read memory. Use this wiki page https://github.com/erfg12/memory.dll/wiki/Read-Memory-Functions
@@ -54,7 +61,7 @@ _EXAMPLE:_ MemLib.writeMemory("godMode", "int", "1", codeFile);
 
 _EXAMPLE:_ if your code file has SomeLabel=SomeCode
 
-    MemLib.LoadCode("SomeLabel", Application.StartupPath + @"\codes.ini");`
+        MemLib.LoadCode("SomeLabel", Application.StartupPath + @"\codes.ini");
 
 Would return:
 
