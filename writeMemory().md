@@ -1,0 +1,25 @@
+    bool writeMemory(string code, string type, string write, string file = "")
+
+**code** = address, module + pointer + offset, module + offset or label in INI file.
+
+**type** = byte, bytes, float, int, string, long.
+
+**write** = must be in string format, but you can write whatever as long as the type is set.
+
+**file** = can be blank if write/read from address. Otherwise, use a path/file string.
+
+#### Write bytes
+    MemLib.writeMemory("0x006163DB","bytes", "EB F9");
+
+#### Write float
+    MemLib.writeMemory("0x006163DB", "float", "50.55");
+
+#### Write integer
+    MemLib.writeMemory("0x006163DB", "int", "100");
+
+#### Write string
+    MemLib.writeMemory("0x006163DB", "string", "This is a test");
+
+**EXAMPLE INI FILE:** MemLib.writeMemory("health", "int", "100", "codes.ini");
+
+**EXAMPLE MODULE+POINTER+OFFSET:** MemLib.writeMemory("game.exe+0x006163DB+0x455", "int", "100");
