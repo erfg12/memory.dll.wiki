@@ -1,6 +1,6 @@
 Let's say you Browse Memory in Cheat Engine and you're looking for this array of bytes (AoB)...
 
-> ?? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05
+> ?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05
 
 To do a sigScan (AoB Scanning) in C# using Memory.dll we would use the following code...
 
@@ -8,7 +8,7 @@ To do a sigScan (AoB Scanning) in C# using Memory.dll we would use the following
 
 or
 
-`MemLib.AoBScan(0x00500000, 0x300000, "?? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05");`
+`MemLib.AoBScan(0x00500000, 0x300000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05");`
 
 This would let us scan between addresses 0x00500000 and 0x00800000 looking for the above array of bytes.
 
