@@ -23,5 +23,5 @@ The function is `IntPtr AoBScan(int min, int length, string code, string file)`
 ## Complete Code Example (read float value)
     //find address by AoB scan
     IntPtr myAddress = MemLib.AoBScan(0x00500000, 0x300000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B");
-    float myAddress = readFloat(myAddress.ToString("x8"));`
-    MessageBox.Show(myAddress.ToString());`
+    float myAddress = readFloat(myAddress.ToString("x8"));
+    MessageBox.Show(myAddress.ToString());
