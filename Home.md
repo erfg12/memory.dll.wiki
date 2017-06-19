@@ -12,6 +12,8 @@
 
 [sigScan (AoB Scanning)](https://github.com/erfg12/memory.dll/wiki/sigScan-(AoB-Scanning))
 
+[writeMemory](https://github.com/erfg12/memory.dll/wiki/writeMemory())
+
 
 ***
 
