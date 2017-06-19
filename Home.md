@@ -25,5 +25,4 @@
 
 ## EXAMPLE PROJECTS
 
-* [EQTrainer](https://github.com/erfg12/EQTrainer)
 * [Game-Trainers](https://github.com/erfg12/Game-Trainers)
