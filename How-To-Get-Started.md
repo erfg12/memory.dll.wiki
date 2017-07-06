@@ -45,5 +45,4 @@ If you are making an ini file to hold all your codes in, [use the INI example pa
 
 For more examples, please see the projects listed below.
 
-* https://github.com/erfg12/EQTrainer
 * https://github.com/erfg12/Game-Trainers
