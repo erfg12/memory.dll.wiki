@@ -4,6 +4,6 @@ You can do OneClick security with a code signing certificate, or...
 
 In Visual Studio right click Project > Add New Item > "Application Manifest File".
 
-Change <requestedExecutionLevel> element to:
+Change `<requestedExecutionLevel>` element to:
 
-<requestedExecutionLevel level="requireAdministrator" uiAccess="false" />
+`<requestedExecutionLevel level="requireAdministrator" uiAccess="false" />`
