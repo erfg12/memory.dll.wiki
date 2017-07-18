@@ -60,6 +60,9 @@ _TYPES:_ float, int, byte, long, string.
 **string LoadCode(string name, string file)**
 - Read the value in the .ini code file.
 
+**bool isAdmin()**
+- Check if program is running with Administrative Privileges.
+
 _EXAMPLE:_ if your code file has SomeLabel=SomeCode
 
         MemLib.LoadCode("SomeLabel", Application.StartupPath + @"\codes.ini");
