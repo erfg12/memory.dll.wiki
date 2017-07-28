@@ -10,7 +10,7 @@ _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 
         getProcIDFromName("iw4sp"); //dont include .exe
 
-**bool OpenGameProcess(int procID)**
+**bool OpenProcess(int procID)**
 - Open a program's process by the process ID. Use getProcIDFromName to help find this as process IDs change. Returns true on success, returns false on failure.
 
 **void closeProcess()**
