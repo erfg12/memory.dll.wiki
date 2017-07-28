@@ -21,7 +21,7 @@ Now open the process for read/write using the following code in whichever functi
 
     if (gameProcId != 0)
     {
-    MemLib.OpenGameProcess(gameProcId);
+    MemLib.OpenProcess(gameProcId);
     }
 
 Now you can read or write to a specific memory pointer/offset using the external memory library.
