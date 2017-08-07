@@ -18,7 +18,7 @@ If you plan on using an ini file, our INI file code would look like this...
 
 `mySigScan=?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B`
 
-The function is `IntPtr AoBScan(int start, int length, string code, string file)`
+The function is `Task<Int64> AoBScan(int start, int length, string code, string file)`
 
 ## Complete Code Example (read float value)
     //find address by AoB scan, and read float value
