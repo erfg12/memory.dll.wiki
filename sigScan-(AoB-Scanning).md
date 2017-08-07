@@ -4,11 +4,11 @@ Let's say you Browse Memory in Cheat Engine and you're looking for this array of
 
 To do a sigScan (AoB Scanning) in C# using Memory.dll we would use the following code...
 
-`MemLib.AoBScan("mySigScan", codeFile);`
+`MemLib.AoBScan(0x00000000, 0x70000000, "mySigScan", codeFile);`
 
-or
+or without an ini file, it will look like this...
 
-`MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B");`
+`MemLib.AoBScan(0x00000000, 0x70000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B");`
 
 This would let us scan, looking for the above array of bytes.
 
@@ -18,11 +18,11 @@ If you plan on using an ini file, our INI file code would look like this...
 
 `mySigScan=?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B`
 
-The function is `IntPtr AoBScan(string code, string file)`
+The function is `IntPtr AoBScan(int start, int length, string code, string file)`
 
 ## Complete Code Example (read float value)
     //find address by AoB scan, and read float value
-    IntPtr myAddress = MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
+    IntPtr myAddress = MemLib.AoBScan(0x0D000000, 0x11000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
     float myValue = readFloat(myAddress.ToString("x8"));
     MessageBox.Show(myValue.ToString());
 
