@@ -16,7 +16,7 @@ AoBScan will return the address of the found scan location.
 
 If you plan on using an ini file, our INI file code would look like this...
 
-`mySigScan=?? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B 00 5F 00 73 00 05`
+`mySigScan=?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B`
 
 The function is `IntPtr AoBScan(string code, string file)`
 
@@ -25,3 +25,5 @@ The function is `IntPtr AoBScan(string code, string file)`
     IntPtr myAddress = MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
     float myValue = readFloat(myAddress.ToString("x8"));
     MessageBox.Show(myValue.ToString());
+
+Please note that this function uses task parallelism. That means it will use all available threads on your CPU and max out your CPU usage in order to search as quickly as possible for that array of bytes in the target process.
