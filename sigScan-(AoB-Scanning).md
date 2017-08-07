@@ -21,9 +21,9 @@ If you plan on using an ini file, our INI file code would look like this...
 The function is `Task<Int64> AoBScan(int start, int length, string code, string file)`
 
 ## Complete Code Example (read float value)
-    //find address by AoB scan, and read float value
-    IntPtr myAddress = MemLib.AoBScan(0x0D000000, 0x11000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
-    float myValue = readFloat(myAddress.ToString("x8"));
+    //Example: find address by AoB scan between 0x0D000000 and 0x20000000 and return float value.
+    IntPtr myAddress = MemLib.AoBScan(0x0D000000, 0x12000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
+    float myValue = readFloat("0x"+myAddress.ToString("x8"));
     MessageBox.Show(myValue.ToString());
 
 Please note that this function uses task parallelism. That means it will use all available threads on your CPU and max out your CPU usage in order to search as quickly as possible for that array of bytes in the target process. The more threads you have available, the faster the resulting address will return.
