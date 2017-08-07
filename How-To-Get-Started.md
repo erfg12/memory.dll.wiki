@@ -2,9 +2,7 @@ Use Visual Studios .net to start on your Windows PC with the C# language.
 
 Create a new project (Windows Form Application, WPF Application or Console Application, etc).
 
-Right click on the project, click Add > Reference... > Browse... (select memory.dll) > Press OK button.
-
-You should now see memory.dll in the refrences tree to the right on the Solution Explorer.
+Get memory.dll from NuGet packages in Visual Studio. You should now see memory.dll in the refrences tree to the right on the Solution Explorer.
 
 Open the application's code view and add this to the very top of the code.
 
