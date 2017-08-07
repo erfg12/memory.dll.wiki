@@ -26,4 +26,4 @@ The function is `IntPtr AoBScan(string code, string file)`
     float myValue = readFloat(myAddress.ToString("x8"));
     MessageBox.Show(myValue.ToString());
 
-Please note that this function uses task parallelism. That means it will use all available threads on your CPU and max out your CPU usage in order to search as quickly as possible for that array of bytes in the target process.
+Please note that this function uses task parallelism. That means it will use all available threads on your CPU and max out your CPU usage in order to search as quickly as possible for that array of bytes in the target process. The more threads you have available, the faster the resulting address will return.
