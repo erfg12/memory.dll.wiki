@@ -4,7 +4,7 @@ You can do OneClick security with a code signing certificate, or...
 
 In Visual Studio...
 
-`right click Project` > `Add New Item` > `Visual C# Items` > `General` > `"Application Manifest File"`.
+`Project` > `Add New Item` > `Visual C# Items` > `General` > `"Application Manifest File"`.
 
 Change the `requestedExecutionLevel` element to:
 
