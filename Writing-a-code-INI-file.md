@@ -1,4 +1,4 @@
-INI files are OPTIONAL! You can write to addresses and leave the codeFile argument empty.
+_INI files are OPTIONAL! You can write to addresses and leave the codeFile argument empty._
 
 .ini files must have the same starting format `[codes]` followed by the variable you will be using in your C# program. Use notepad to rename a .txt extension file to .ini
 
