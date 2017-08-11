@@ -18,7 +18,11 @@ If you plan on using an ini file, our INI file code would look like this...
 
 `mySigScan=?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B`
 
-The function is `Task<Int64> AoBScan(int start, int length, string code, string file)`
+and our function would be...
+
+`MemLib.AoBScan(0x00000000, 0x70000000, "mySigScan", codeFile);`
+
+The function structure is `Task<Int64> AoBScan(int start, int length, string code, string file)`
 
 ## Complete Code Example (read float value)
     //Example: find address by AoB scan between 0x0D000000 and 0x20000000 and return float value.
