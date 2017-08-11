@@ -2,8 +2,10 @@ When creating a new trainer project with the memory.dll you need to have the pro
 
 You can do OneClick security with a code signing certificate, or...
 
-In Visual Studio `right click Project` > `Add New Item` > `Visual C# Items` > `General` > `"Application Manifest File"`.
+In Visual Studio...
 
-Change `<requestedExecutionLevel>` element to:
+`right click Project` > `Add New Item` > `Visual C# Items` > `General` > `"Application Manifest File"`.
+
+Change the `requestedExecutionLevel` element to:
 
 `<requestedExecutionLevel level="requireAdministrator" uiAccess="false" />`
