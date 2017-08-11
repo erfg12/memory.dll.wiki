@@ -1,3 +1,5 @@
+INI files are OPTIONAL! You can write to addresses and leave the codeFile argument empty.
+
 .ini files must have the same starting format `[codes]` followed by the variable you will be using in your C# program. Use notepad to rename a .txt extension file to .ini
 
 Base is the same thing as saying game.exe+0x00505CE4
