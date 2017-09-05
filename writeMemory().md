@@ -8,8 +8,11 @@
 
 **file** = can be blank if write/read from address. Otherwise, use a path/file string.
 
+#### Write byte
+    MemLib.writeMemory("0x006163DB","byte", "0xEB");
+
 #### Write bytes
-    MemLib.writeMemory("0x006163DB","bytes", "EB F9");
+    MemLib.writeMemory("0x006163DB","bytes", "0xEB 0xF9");
 
 #### Write float
     MemLib.writeMemory("0x006163DB", "float", "50.55");
@@ -19,6 +22,9 @@
 
 #### Write string
     MemLib.writeMemory("0x006163DB", "string", "This is a test");
+
+#### Write long
+    MemLib.writeMemory("0x006163DB", "long", "0x012345678910");
 
 **EXAMPLE INI FILE:** MemLib.writeMemory("health", "int", "100", "codes.ini");
 
