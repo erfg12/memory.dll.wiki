@@ -1,16 +1,10 @@
-This "for loop" below will write an array of 0xFF (255) 17 bytes long.
+To write a byte array all at the same time, use writeMemory() with type "bytes".
+
+    writeMemory("0x12345678", "bytes", "0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF 0xFF");
+
+If you need to write 1 byte at a time, this is a "for loop" that will write an array of 0xFF (255) 17 bytes long.
 
     for (int i = 0; i < 17; i++)
     {
         MemLib.writeMove("0x12345678", "byte", "255", i);
-    }
-
-Otherwise to write a specific array of bytes, first we make the array, then we loop through it with foreach.
-
-    string[] ourArray = new string[5]{ "0x64", "0x34", "0x56", "0x32", "0x65" };
-    int i = 0;
-    foreach (string oA in ourArray)
-    {
-        MemLib.writeMove("0x12345678", "byte", oA, i);
-        i++;
     }
