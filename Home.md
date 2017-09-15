@@ -28,3 +28,7 @@
 ## EXAMPLE PROJECTS
 
 * [Game-Trainers](https://github.com/erfg12/Game-Trainers)
+
+## VIDEO EXAMPLES
+
+[![New Age Soldiers Video](https://img.youtube.com/vi/OKJsbDDh5CE/0.jpg)](https://www.youtube.com/watch?v=OKJsbDDh5CE)
