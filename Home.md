@@ -21,7 +21,7 @@
 
 ## EXAMPLES
 
-* [Game-Trainers](https://github.com/erfg12/Game-Trainers)
+[Game-Trainers GitHub](https://github.com/erfg12/Game-Trainers)
 
 ## VIDEOS
 
