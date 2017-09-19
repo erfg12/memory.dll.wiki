@@ -16,8 +16,6 @@
 
 [Official Project Page](https://newagesoldier.com/memory-hacker/)
 
-[Getting Support](https://github.com/erfg12/memory.dll/wiki/Support)
-
 
 ***
 
