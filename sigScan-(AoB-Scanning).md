@@ -24,7 +24,7 @@ and our function would be...
 
 ## Complete Code Example (read float value)
     //Example: find address by AoB scan between 0x0D000000 and 0x20000000 and return float value.
-    IntPtr myAddress = MemLib.AoBScan("0x0D000000", 0x12000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
+    long myAddress = MemLib.AoBScan("0x0D000000", 0x12000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
     float myValue = readFloat("0x"+myAddress.ToString("x8"));
     MessageBox.Show(myValue.ToString());
 
