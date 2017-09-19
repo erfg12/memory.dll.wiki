@@ -4,21 +4,15 @@ Let's say you Browse Memory in Cheat Engine and you're looking for this array of
 
 ### AoBScan() Structure
 
-`AoBScan(string start, Int64 length, string search, string file = "")`
+`Task<Int64> AoBScan(string start, Int64 length, string search, string file = "")`
 
 ### AoBScan() Usage
 
 Here's an example of AoB Scanning in C# using Memory.dll...
 
-`MemLib.AoBScan("0x00000000", 0x70000000, "mySigScan", codeFile);`
+`MemLib.AoBScan("base", 0x70000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00");`
 
-or without an ini file, it will look like this...
-
-`MemLib.AoBScan("0x00000000", 0x70000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B");`
-
-This would let us scan, looking for the above array of bytes.
-
-AoBScan will return the address of the found scan location.
+This would let us scan, looking for the above array of bytes and return the address.
 
 If you plan on using an ini file, our INI file code would look like this...
 
@@ -27,8 +21,6 @@ If you plan on using an ini file, our INI file code would look like this...
 and our function would be...
 
 `MemLib.AoBScan("0x00000000", 0x70000000, "mySigScan", codeFile);`
-
-The function structure is `Task<Int64> AoBScan(int start, int length, string code, string file)`
 
 ## Complete Code Example (read float value)
     //Example: find address by AoB scan between 0x0D000000 and 0x20000000 and return float value.
