@@ -32,4 +32,4 @@ Please note that this function uses task parallelism. That means it will use all
 
 ### Example: Scanning the entire main module
 
-MemLib.AoBScan("base",m.procs.MainModule.ModuleMemorySize,"?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
+`MemLib.AoBScan("base",m.procs.MainModule.ModuleMemorySize,"?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;`
