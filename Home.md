@@ -7,6 +7,7 @@
 * Open process with ID or name and full privileges.
 * Inject DLLs and create named pipes to communicate with them.
 * Read & write to addresses.
+* Can make .ini for codes.
 * Address structures can include modules with offsets. 
     * _Example: "game.exe+0x12345678,0x12,0x34,0x56"_
 
