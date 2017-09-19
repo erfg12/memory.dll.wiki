@@ -5,3 +5,5 @@ When making your trainer for a 64-bit game, make sure you un-check your "Prefer 
 ![](https://s26.postimg.org/shyabkoix/Untitled-1.png)
 
 How can you check if the game you want to hack is 64-bit? Check task manager, or use the boolean function is64bit().
+
+If you want to use Task Manager, [check this article out](https://www.digitalcitizen.life/3-ways-learn-whether-windows-program-64-bit-or-32-bit).
