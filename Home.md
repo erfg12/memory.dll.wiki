@@ -2,6 +2,7 @@
 
 ### FEATURES
 
+* Built in C#.
 * 32bit and 64bit games supported.
 * AoB scanning with full & partial masking.
 * Open process with ID or name and full privileges.
