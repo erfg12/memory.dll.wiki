@@ -1,3 +1,7 @@
+First, open Visual Studio and create a new VB.Net application (Win Forms, Console or WPF).
+
+Click Projects _(top menu item)_ > Manage NuGet Packages... > Browse _(top menu item)_ > Search for memory.dll
+
 Place Imports statement above Public Class.
 ```vb.net
 Imports Memory
