@@ -1,12 +1,32 @@
 We will use C# to make the named pipe server, and C++ to make our named pipe client. This will let us trigger internal functions within the game whenever we want via C# functions.
 
-First, [make your C++ DLL](https://github.com/erfg12/memory.dll/wiki/Make-a-Named-Pipe-DLL-(Cplusplus)).
+First, [make your C++ DLL with a named pipe called EQTpipe](https://github.com/erfg12/memory.dll/wiki/Make-a-Named-Pipe-DLL-(Cplusplus)).
 
-Then, we use our C# code to send the "warp" command through the named pipe to trigger our game's internal function.
+Then, we use our C# code to send the "warp" command through the named pipe to trigger our game's internal function. This example uses the button named "teleportBtn" with the click action "teleportBtn_Click".
 
 > C# Code
 
-    Thread ClientThread = new Thread(() => NewThreadStartClient("warp"));
-    ClientThread.Start();
+    public void NewThreadStartClient(string func)
+        {
+            //Debug.Write("EQTPipe" + eqgameID);
+            using (NamedPipeClientStream pipeStream = new NamedPipeClientStream("EQTPipe"))
+            {
+                if (!pipeStream.IsConnected)
+                    pipeStream.Connect();
 
-If you prefer a more safe, temporary DLL injection method, [read this wiki article](https://github.com/erfg12/memory.dll/wiki/Inject-a-temporary-DLL-(CPlusPlus)).
+                //Debug.Write("[Client] Pipe connection established");
+                using (StreamWriter sw = new StreamWriter(pipeStream))
+                {
+                    if (sw.AutoFlush == false)
+                        sw.AutoFlush = true;
+                    sw.WriteLine(func);
+                }
+            }
+        }
+
+    private void teleportBtn_Click(object sender, EventArgs e) {
+        Thread ClientThread = new Thread(() => NewThreadStartClient("warp"));
+        ClientThread.Start();
+    }
+
+If you prefer a more safe temporary DLL injection method, [read this wiki article](https://github.com/erfg12/memory.dll/wiki/Inject-a-temporary-DLL-(CPlusPlus)).
