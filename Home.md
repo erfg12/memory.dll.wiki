@@ -5,13 +5,13 @@
 * Built with C# for .NET projects.
 * 32bit and 64bit games supported.
 * AoB scanning with full & partial masking.
-    * _Example_: "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00"
+    * _Example: "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00"_
 * Open process with ID or name and full privileges.
 * Inject DLLs and create named pipes to communicate with them.
 * Read & write to addresses.
 * Can make external .ini file for code storage.
 * Address structures can include modules with multiple offsets. 
-    * _Example_: "game.exe+0x12345678,0x12,0x34,0x56"_
+    * _Example: "game.exe+0x12345678,0x12,0x34,0x56"_
 
 ***
 
