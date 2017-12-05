@@ -2,7 +2,7 @@ We will use C# to make the named pipe server, and C++ to make our named pipe cli
 
 First, [make your C++ DLL with a named pipe called EQTpipe](https://github.com/erfg12/memory.dll/wiki/Make-a-Named-Pipe-DLL-(Cplusplus)).
 
-Then, we use our C# code to send the "warp" command through the named pipe to trigger our game's internal function. This example uses the button named "teleportBtn" with the click action "teleportBtn_Click".
+Then, we use our C# code to send the "warp" command through the named pipe to trigger our game's internal function. This example uses the button named "teleportBtn" with the click action "teleportBtn_Click". Don't forget to inject your DLL prior to calling any named pipe functions.
 
 > C# Code
 
@@ -22,6 +22,10 @@ Then, we use our C# code to send the "warp" command through the named pipe to tr
                 }
             }
         }
+
+    private void injectDLLBtn_Click(object sender, EventArgs e) {
+        MemLib.InjectDLL("my.dll");
+    }
 
     private void teleportBtn_Click(object sender, EventArgs e) {
         Thread ClientThread = new Thread(() => NewThreadStartClient("warp"));
