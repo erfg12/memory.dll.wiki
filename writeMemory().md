@@ -1,6 +1,6 @@
     bool writeMemory(string code, string type, string write, string file = "")
 
-**code** = address, module + pointer + offset, module + offset or label in INI file.
+**code** = The memory address or INI file label.
 
 **type** = byte, bytes, float, int, string, long.
 
