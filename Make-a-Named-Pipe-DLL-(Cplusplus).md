@@ -36,7 +36,7 @@ This C++ DLL will create a named pipe called EQTPipe and the DLL will stay injec
 	char text[1024];
     DWORD dwRead;
 
-	std::string myProcID = "\\\\.\\pipe\\EQTPipe" + std::to_string(GetCurrentProcessId());
+	std::string myProcID = "\\\\.\\pipe\\EQTPipe");
 	std::wstring To(myProcID.begin(), myProcID.end());
 	LPCWSTR a = To.c_str();
 
