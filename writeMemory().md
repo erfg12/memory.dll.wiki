@@ -26,8 +26,10 @@
 #### Write long
     MemLib.writeMemory("0x006163DB", "long", "0x012345678910");
 
-**EXAMPLE INI FILE:** MemLib.writeMemory("health", "int", "100", "codes.ini");
+### EXAMPLE INI FILE 
+    MemLib.writeMemory("health", "int", "100", "codes.ini");
 
-**EXAMPLE MODULE+POINTER+OFFSET:** MemLib.writeMemory("game.exe+0x006163DB+0x455", "int", "100");
+### EXAMPLE MODULE+POINTER+OFFSET+OFFSET+OFFSET 
+    MemLib.writeMemory("game.exe+0x006163DB,0x455,0x54,0xC455", "int", "100");
 
 [writing an ini file](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file)
