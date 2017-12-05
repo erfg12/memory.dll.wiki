@@ -27,6 +27,12 @@
     MemLib.writeMemory("0x006163DB", "long", "0x012345678910");
 
 ### EXAMPLE INI FILE 
+> codes.ini
+
+    health=game.exe+0x006163DB,0x455,0x54,0xC455
+
+> C# code
+
     MemLib.writeMemory("health", "int", "100", "codes.ini");
 
 ### EXAMPLE MODULE+POINTER+OFFSET+OFFSET+OFFSET 
