@@ -5,7 +5,7 @@
 * Built with C# for .NET projects.
 * 32bit and 64bit games supported.
 * AoB scanning with full & partial masking.
-    * _Example: "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00"_
+    * _Example: "?? ?? ?? ?5 ?? ?? 5? 00 ?? A9 C3 3B ?? 00 50 00"_
 * Open process with ID or name and full privileges.
 * Inject DLLs and create named pipes to communicate with them.
 * Read & write to addresses.
