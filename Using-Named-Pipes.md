@@ -1,4 +1,4 @@
-We will use C# to make the named pipe server, and C++ to make our named pipe client. This will let us trigger internal functions within the game whenever we want via C# functions.
+Both the C# form application, and the C++ injected DLL will share a named pipe to communicate back and forth. This will let us trigger internal functions within the game whenever we want via our C# application functions.
 
 First, [make your C++ DLL with a named pipe called EQTpipe](https://github.com/erfg12/memory.dll/wiki/Make-a-Named-Pipe-DLL-(Cplusplus)).
 
