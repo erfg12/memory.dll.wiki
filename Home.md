@@ -8,6 +8,7 @@
     * _Example: "?? ?? ?? ?5 ?? ?? 5? 00 ?? A9 C3 3B ?? 00 50 00"_
 * Open process with ID or name and full privileges.
 * Inject DLLs and create named pipes to communicate with them.
+    * See [this wiki article](https://github.com/erfg12/memory.dll/wiki/Make-a-Named-Pipe-DLL-(Cplusplus)) for more info.
 * Read & write to addresses.
 * Can make external .ini file for code storage.
 * Address structures can include modules with multiple offsets. 
