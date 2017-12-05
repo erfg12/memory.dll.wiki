@@ -26,6 +26,8 @@
 #### Write long
     MemLib.writeMemory("0x006163DB", "long", "0x012345678910");
 
+***
+
 ### EXAMPLE INI FILE 
 > codes.ini
 
@@ -37,5 +39,13 @@
 
 ### EXAMPLE MODULE+POINTER+OFFSET+OFFSET+OFFSET 
     MemLib.writeMemory("game.exe+0x006163DB,0x455,0x54,0xC455", "int", "100");
+
+### EXAMPLE SUCCESS CHECK
+
+    if (MemLib.writeMemory("game.exe+0x006163DB,0x455,0x54,0xC455", "int", "100")){
+        MessageBox.Show("Memory Write Was Successful!");
+    } else {
+        MessageBox.Show("Memory Write Was NOT Successful.");
+    }
 
 [writing an ini file](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file)
