@@ -6,7 +6,7 @@
 
 **write** = must be in string format, but you can write whatever as long as the type is set.
 
-**file** = can be blank if write/read from address. Otherwise, use a path/file string.
+**file** = Path with INI file name. (OPTIONAL)
 
 #### Write byte
     MemLib.writeMemory("0x006163DB","byte", "0xEB");
