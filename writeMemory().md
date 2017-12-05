@@ -29,6 +29,7 @@
 ***
 
 ### EXAMPLE INI FILE 
+more info: [writing an ini file](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file)
 > codes.ini
 
     health=game.exe+0x006163DB,0x455,0x54,0xC455
@@ -47,5 +48,3 @@
     } else {
         MessageBox.Show("Memory Write Was NOT Successful.");
     }
-
-[writing an ini file](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file)
