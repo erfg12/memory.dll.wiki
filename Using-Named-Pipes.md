@@ -8,7 +8,6 @@ Then, we use our C# code to send the "warp" command through the named pipe to tr
 
     public void NewThreadStartClient(string func)
         {
-            //Debug.Write("EQTPipe" + eqgameID);
             using (NamedPipeClientStream pipeStream = new NamedPipeClientStream("EQTPipe"))
             {
                 if (!pipeStream.IsConnected)
