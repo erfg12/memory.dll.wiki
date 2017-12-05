@@ -1,4 +1,4 @@
-This C++ DLL will create a named pipe called EQTPipe. If you send the command "warp" through the named pipe, it will trigger the "ResetView();" function that we create in this code. This function will then trigger the function at the address 0x006053D4 in our game.
+This C++ DLL will create a named pipe called EQTPipe. If you send the command "warp" through the named pipe, it will trigger the "ResetView();" function that we create in this code. This function will then trigger the internal function at the address 0x006053D4 in our game.
 
     #define MoveLocalPlayerToSafeCoords 0x006053D4;
 
