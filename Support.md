@@ -1,1 +1,1 @@
-If you have questions, please join our Discord chat channel: https://discord.gg/YCkkWah
+If you have questions, please join our Discord chat channel: https://discord.gg/E3Hj7za
