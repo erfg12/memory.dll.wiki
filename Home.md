@@ -18,7 +18,7 @@
 
 ### LINKS
 
-[Official Project Page](https://newagesoldier.com/memory-hacker/)
+[Official Project Page](https://erfg12.github.io/memory.dll/)
 
 
 ***
