@@ -16,7 +16,7 @@ Now open the process for read/write using the following code in whichever functi
 
 Use Task Manager > Details to find the specific GAME_NAME. Example: World of Warcraft is WoW (WoW.exe without the .exe)
 
-    MemLib.OpenProcess(MemLib.getProcIDFromName("GAME_NAME"));
+    MemLib.OpenProcess("GAME_NAME");
 
 Now you can read or write to a specific memory pointer/offset using the external memory library.
 
