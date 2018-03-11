@@ -5,6 +5,8 @@
 
 [RegisterHotKey Function](https://msdn.microsoft.com/en-us/library/windows/desktop/ms646309(v=vs.85).aspx)
 
+[Control.WndProc Method](https://msdn.microsoft.com/en-us/library/system.windows.forms.control.wndproc(v=vs.110).aspx)
+
 # C# CODE
 Add Interop Services above the namespace:
 
