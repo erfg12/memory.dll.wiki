@@ -37,8 +37,8 @@ In your form load or initialize function register the hotkey like so:
 
     public Form1()
     {
-        RegisterHotKey(this.Handle, 1, 0x0002, 0x31); //hold down CTRL (0x0002) and press 1 (0x31) key, trigger ID 1 in WndProc
-        RegisterHotKey(this.Handle, 1, 0x0000, 0x31); //second example. Just press 1 (0x31) key, trigger same ID 1 in WndProc
+        RegisterHotKey(this.Handle, 1, 2, '1'); //hold down CTRL (0x0002) and press 1 key, trigger ID 1 in WndProc
+        RegisterHotKey(this.Handle, 1, 0, '1'); //second example. Just press 1 key, trigger same ID 1 in WndProc
     }
 
 Our execFunction(). This is just an example function, change it to whatever you want:
