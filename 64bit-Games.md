@@ -6,4 +6,6 @@ When making your trainer for a 64-bit game, make sure you un-check your "Prefer 
 
 To check if a game is 64 bit, use Task Manager. [Read this article](https://www.digitalcitizen.life/3-ways-learn-whether-windows-program-64-bit-or-32-bit).
 
+![](https://www.digitalcitizen.life/sites/default/files/img/apps_64bit/32vs64bit4.png)
+![](https://www.digitalcitizen.life/sites/default/files/img/apps_64bit/32vs64bit5.png)
 ![](https://www.digitalcitizen.life/sites/default/files/img/apps_64bit/32vs64bit6.png)
