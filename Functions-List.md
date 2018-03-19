@@ -11,7 +11,7 @@ _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
         getProcIDFromName("iw4sp"); //dont include .exe
 
 **bool OpenProcess(int procID) OR bool OpenProcess(string procName)**
-- This function uses overloading so you can use either an integer (proc ID) or a string (process name). This opens a program's process by the process ID OR name. Returns true on success, returns false on failure.
+- This function uses overloading so you can use either an integer (proc ID) or a string (process name). This opens a program's process by the process ID OR name. Returns true on success, returns false on failure. This function will check if the process is already open, and will check if it's running. You can use this in an infinite loop in a new thread.
 
 **void closeProcess()**
 - Triggers the CloseHandle function.
