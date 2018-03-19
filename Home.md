@@ -3,6 +3,7 @@
 ### FEATURES
 
 * Built with C# for .NET projects.
+* Check if process is running and open, all in 1 function.
 * 32bit and 64bit games supported.
 * AoB scanning with full & partial masking.
     * _Example: "?? ?? ?? ?5 ?? ?? 5? 00 ?? A9 C3 3B ?? 00 50 00"_
