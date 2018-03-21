@@ -3,6 +3,8 @@
 
 _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 
+![](https://erfg12.github.io/memory.dll/table-setup.png)
+
 ***
 
 **long readLong(string code, string file = "")**
