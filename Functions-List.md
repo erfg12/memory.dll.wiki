@@ -33,7 +33,7 @@ _EXAMPLE:_ Write integer 1, to 8 different addresses, 250 bytes apart.
         }
 
 **bool writeMemory(string code, string type, string write, string file)**
-- Write to pointer/offset. Returns false on failure, returns true on success.
+- Write to pointer/offset. Returns false on failure, returns true on success. [Setup.](https://erfg12.github.io/memory.dll/table-setup.png)
 
 _TYPES:_ float, int, byte, long, string.
 
