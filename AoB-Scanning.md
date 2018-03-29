@@ -1,35 +1,41 @@
+### Cheat Engine Example:
+
+![](https://i.imgur.com/DqNarPP.png)
+
 Let's say you Browse Memory in Cheat Engine and you're looking for this array of bytes (AoB)...
 
 > ?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B
 
-### AoBScan() Structure
+### AoBScan() Structures
 
-`Task<Int64> AoBScan(string start, Int64 length, string search, string file = "")`
+    /// <param name="search">array of bytes to search for, OR your ini code label.</param>
+    /// <param name="writable">Include writable addresses in scan</param>
+    /// <param name="executable">Include executable addresses in scan</param>
+    /// <param name="file">ini file (OPTIONAL)</param>
+    /// <returns>IEnumerable of all addresses found.</returns>
+    public async Task<IEnumerable<long>> AoBScan(string search, bool writable = false, bool executable = true, string file = "")
+
+    /// <param name="start">Your starting address.</param>
+    /// <param name="end">ending address</param>
+    /// <param name="search">array of bytes to search for, OR your ini code label.</param>
+    /// <param name="file">ini file (OPTIONAL)</param>
+    /// <param name="writable">Include writable addresses in scan</param>
+    /// <param name="executable">Include executable addresses in scan</param>
+    /// <returns>IEnumerable of all addresses found.</returns>
+    public async Task<IEnumerable<long>> AoBScan(long start, long end, string search, bool writable = false, bool executable = true, string file = "")
 
 ### AoBScan() Usage
 
 Here's an example of AoB Scanning in C# using Memory.dll...
 
-`MemLib.AoBScan("base", 0x70000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00");`
+    long myAoBScan = await MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00");
 
 This would let us scan, looking for the above array of bytes and return the address.
 
 If you plan on using an ini file, our INI file code would look like this...
 
-`mySigScan=?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B`
+> mySigScan=?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B
 
 and our function would be...
 
-`MemLib.AoBScan("0x00000000", 0x70000000, "mySigScan", codeFile);`
-
-## Complete Code Example (read float value)
-    //Example: find address by AoB scan between 0x0D000000 and 0x20000000 and return float value.
-    long myAddress = MemLib.AoBScan("0x0D000000", 0x12000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;
-    float myValue = readFloat("0x"+myAddress.ToString("x8"));
-    MessageBox.Show(myValue.ToString());
-
-Please note that this function uses task parallelism. That means it will use all available threads on your CPU and max out your CPU usage in order to search as quickly as possible for that array of bytes in the target process. The more threads you have available, the faster the resulting address will return.
-
-### Example: Scanning the entire main module
-
-`MemLib.AoBScan("base",m.procs.MainModule.ModuleMemorySize,"?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B").Result;`
+    long myAoBScan = await MemLib.AoBScan("mySigScan", codeFile);
