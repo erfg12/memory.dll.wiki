@@ -29,7 +29,7 @@ Here's an example of AoB Scanning in C# using Memory.dll...
 ```csharp
 long myAoBScan = (await MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00")).FirstOrDefault();
 ```
-This would let us scan, looking for the above array of bytes and return the address.
+This would let us scan, looking for the above array of bytes and return the first found address.
 
 If you plan on using an ini file, our INI file code would look like this...
 
