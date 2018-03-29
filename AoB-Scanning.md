@@ -28,7 +28,7 @@ Let's say you Browse Memory in Cheat Engine and you're looking for this array of
 
 Here's an example of AoB Scanning in C# using Memory.dll...
 
-    long myAoBScan = await MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00");
+    long myAoBScan = (await MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00")).FirstOrDefault();
 
 This would let us scan, looking for the above array of bytes and return the address.
 
@@ -38,4 +38,4 @@ If you plan on using an ini file, our INI file code would look like this...
 
 and our function would be...
 
-    long myAoBScan = await MemLib.AoBScan("mySigScan", codeFile);
+    long myAoBScan = (await MemLib.AoBScan("mySigScan", codeFile)).FirstOrDefault();
