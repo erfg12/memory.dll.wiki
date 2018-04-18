@@ -21,6 +21,8 @@
 
 [Official Project Page](https://erfg12.github.io/memory.dll/)
 
+[Learn C#](http://learncs.org/)
+
 
 ***
 
