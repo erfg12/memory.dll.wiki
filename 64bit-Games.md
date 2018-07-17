@@ -2,7 +2,7 @@ When making your trainer for a 64-bit game, make sure you un-check your "Prefer 
 
 **Project** _(top bar tab)_ > **(project name) Properties...** _(very bottom)_ > **Build** _(left tab)_.
 
-![](https://s26.postimg.org/shyabkoix/Untitled-1.png)
+![](https://erfg12.github.io/memory.dll/64bit-fix.png)
 
 To check if a game is 64 bit, use Task Manager. [Read this article](https://www.digitalcitizen.life/3-ways-learn-whether-windows-program-64-bit-or-32-bit).
 
