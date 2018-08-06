@@ -10,51 +10,51 @@ _EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
 **long readLong(string code, string file = "")**
 - Read a long value. Used for 64 bit long values.
 
-**float readFloat(string code, string file)**
+**float readFloat(string code, string file = "")**
 - Read a float value. This can be a decimal or double too.
 
-**float readPFloat(UIntPtr address, string code, string file)**
+**float readPFloat(UIntPtr address, string code, string file = "")**
 - Read a float value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
 
-**string readString(string code, string file)**
+**string readString(string code, string file = "")**
 - Read a string value.
 
-**string readPString(UIntPtr address, string code, string file)**
+**string readPString(UIntPtr address, string code, string file = "")**
 - Read a string value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
 
-**int readInt(string code, string file)**
+**int readInt(string code, string file = "")**
 - Read an integer value.
 
-**int readPInt(UIntPtr address, string code, string file)**
+**int readPInt(UIntPtr address, string code, string file = "")**
 - Read an integer value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
 
-**int readIntMove(string code, int moveQty, string file)**
+**int readIntMove(string code, int moveQty, string file = "")**
 - Read integer value, and move a specific quantity to the right. Good for reading arrays. Use this within a loop statement.
 
 _Example of an int:_ –2147483648 to 2147483647 
 
-**uint readUInt(string code, string file)**
+**uint readUInt(string code, string file = "")**
 - Read a UInteger value.
 
-**ulong readUIntMove(string code, int moveQty, string file)**
+**ulong readUIntMove(string code, int moveQty, string file = "")**
 - Read Uinteger value, and move a specific quantity to the right. Good for reading arrays. Use this within a loop statement.
 
 _Example of a uint:_ 0 to 4294967295
 
-**int read2ByteMove(string code, int moveQty, string file)**
+**int read2ByteMove(string code, int moveQty, string file = "")**
 - Read a 2 byte value, and move a specific quantity to the right. Good for reading arrays. Use this within a loop statement.
 
-**int read2Byte(string code, string file)**
+**int read2Byte(string code, string file = "")**
 - Read a 2 byte value.
 
-**int readByte(string code, string file)**
+**int readByte(string code, string file = "")**
 - Read a 1 byte value.
 
-**int readPByte(UIntPtr address, string code, string file)**
+**int readPByte(UIntPtr address, string code, string file = "")**
 - Read a 1 byte value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
 
 **int readUIntPtr(UIntPtr code)**
 - Read an integer value from a pointer that is not stored in a file.
 
-**IntPtr AoBScan(int min, int length, string code, string file)**
+**IntPtr AoBScan(int min, int length, string code, string file = "")**
 - Find address. [For example code. Go here.](https://github.com/erfg12/memory.dll/wiki/sigScan-(AoB-Scanning))
