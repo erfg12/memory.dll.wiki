@@ -1,5 +1,5 @@
 ## NOTES
-You can substitute "string name" with your actual code and leave "string file" empty.** 
+You can substitute "string name" with your actual code and leave "string file" empty.
 
 ## EXAMPLES
     float current_hp = MemLib.readFloat("gamedll_x64_rwdi.dll+0x007F94E8,0x18,0x18,0xF0,0xB0,6BC");
