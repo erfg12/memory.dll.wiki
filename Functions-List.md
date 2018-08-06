@@ -1,10 +1,3 @@
-## IMPORTANT UPDATE
-**"string file" is not required. You can substitute "string name" with your actual code.** 
-
-_EXAMPLE:_ int current_hp = MemLib.readInt("0x007F94E8,0x9c");
-
-***
-
 **int getProcIDFromName(string name)**
 - Find a program's process ID via a name. Use task manager to find this.
 
