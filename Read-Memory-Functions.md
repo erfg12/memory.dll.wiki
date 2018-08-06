@@ -5,6 +5,11 @@ _EXAMPLE:_
     float current_hp = MemLib.readFloat("gamedll_x64_rwdi.dll+0x007F94E8,0x18,0x18,0xF0,0xB0,6BC");
     MessageBox.Show("My current HP is: " + current_hp.ToString()); //popup msg with 226.9341431
 
+    //OR
+
+    float current_hp = MemLib.readFloat("health", codes.ini); //make a codes.ini file
+    MessageBox.Show("My current HP is: " + current_hp.ToString()); //popup msg with 226.9341431
+
 
 ![](https://erfg12.github.io/memory.dll/table-setup.png)
 
