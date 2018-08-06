@@ -1,5 +1,4 @@
-## IMPORTANT UPDATE
-**You can substitute "string name" with your actual code and leave "string file" empty.** 
+**NOTE: You can substitute "string name" with your actual code and leave "string file" empty.** 
 
 _EXAMPLE:_
 
