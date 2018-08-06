@@ -24,6 +24,6 @@ For more examples, please see the projects listed below.
 
 * https://github.com/erfg12/Game-Trainers
 
-![](https://erfg12.github.io/memory.dll/nugest_browse.png)
+![https://erfg12.github.io/memory.dll/nugest_browse.png](https://erfg12.github.io/memory.dll/nugest_browse.png)
 
-![](https://erfg12.github.io/memory.dll/implementation.png)
+![https://erfg12.github.io/memory.dll/implementation.png](https://erfg12.github.io/memory.dll/implementation.png)
