@@ -1,5 +1,5 @@
 ## IMPORTANT UPDATE
-**As of Version 1.1.0 "string file" is no longer required. You can substitute "string name" with your actual code and leave "string file" empty.** 
+**You can substitute "string name" with your actual code and leave "string file" empty.** 
 
 _EXAMPLE:_
 
