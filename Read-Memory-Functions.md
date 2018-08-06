@@ -2,7 +2,7 @@
 
 _EXAMPLE:_
 
-    float current_hp = MemLib.readFloat("0x007F94E8,0x18,0x18,0xF0,0xB0,6BC");
+    float current_hp = MemLib.readFloat("gamedll_x64_rwdi.dll+0x007F94E8,0x18,0x18,0xF0,0xB0,6BC");
     MessageBox.Show("My current HP is: " + current_hp.ToString());
 
 
