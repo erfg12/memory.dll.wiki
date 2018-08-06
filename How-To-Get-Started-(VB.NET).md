@@ -24,4 +24,6 @@ You can now [read](https://github.com/erfg12/memory.dll/wiki/Read-Memory-Functio
 
 ![](https://erfg12.github.io/memory.dll/nugest_browse.png)
 
+![](https://erfg12.github.io/memory.dll/processes.png)
+
 ![](https://erfg12.github.io/memory.dll/vbdotnet_starting.PNG)
