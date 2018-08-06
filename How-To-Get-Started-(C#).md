@@ -23,3 +23,7 @@ Now you can read or write to a specific memory pointer/offset using the external
 For more examples, please see the projects listed below.
 
 * https://github.com/erfg12/Game-Trainers
+
+![](https://erfg12.github.io/memory.dll/nugest_browse.png)
+
+![](https://erfg12.github.io/memory.dll/implementation.png)
