@@ -63,4 +63,4 @@ _Example of a uint:_ 0 to 4294967295
 - Read an integer value from a pointer that is not stored in a file.
 
 **IntPtr AoBScan(int min, int length, string code, string file = "")**
-- Find address. [For example code. Go here.](https://github.com/erfg12/memory.dll/wiki/sigScan-(AoB-Scanning))
+- Find address. [Visit the AoB-Scanning page](https://github.com/erfg12/memory.dll/wiki/AoB-Scanning)
