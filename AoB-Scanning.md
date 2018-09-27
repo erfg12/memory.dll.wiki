@@ -33,7 +33,7 @@ This would let us scan, looking for the above array of bytes and return the firs
 
 If you plan on using an ini file, our INI file code would look like this...
 
-    [code]
+    [codes]
     mySigScan=?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00 4B 00 50 00 4B
 
 and our function would be...
