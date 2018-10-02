@@ -40,3 +40,5 @@ and our function would be...
 ```csharp
 long myAoBScan = (await MemLib.AoBScan("mySigScan", false, true, codeFile)).FirstOrDefault();
 ```
+
+**NOTE:** _As of 1.2.17 you can use single char masks (?)_
