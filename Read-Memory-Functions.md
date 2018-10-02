@@ -25,8 +25,8 @@ You can substitute "string name" with your actual code and leave "string file" e
 **float readPFloat(UIntPtr address, string code, string file = "")**
 - Read a float value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
 
-**string readString(string code, string file = "")**
-- Read a string value.
+**string readString(string code, string file = "", int length = 32, bool zeroTerminated = true)**
+- Read a string value. You can optionally define the string length, and read to the nearest null char.
 
 **string readPString(UIntPtr address, string code, string file = "")**
 - Read a string value from a pointer to the next offset value. Good for reading specific locations from a function within the program's process.
