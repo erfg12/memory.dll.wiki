@@ -13,6 +13,9 @@ You can substitute "string name" with your actual code and leave "string file" e
 
 ***
 
+**double readDouble(string code, string file = "", bool round = true)
+- Read a double value. round = Round the value to 2 decimal places
+
 **long readLong(string code, string file = "")**
 - Read a long value. Used for 64 bit long values.
 
