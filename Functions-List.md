@@ -1,7 +1,7 @@
 ## **int getProcIDFromName(string name)**
 - Find a program's process ID via a name. Use task manager to find this.
 
-        getProcIDFromName("iw4sp"); //dont include .exe
+        getProcIDFromName("iw4sp"); //dont need to include .exe
 
 ## **bool OpenProcess(int procID) OR bool OpenProcess(string procName)**
 - This function uses overloading so you can use either an integer (proc ID) or a string (process name). This opens a program's process by the process ID OR name. Returns true on success, returns false on failure. This function will check if the process is already open, and will check if it's running. You can use this in an infinite loop in a new thread.
