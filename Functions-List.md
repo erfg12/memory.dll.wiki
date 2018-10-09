@@ -36,7 +36,8 @@
 
 **TYPES:** float, int, byte, 2bytes, bytes, long, string, double.
 
-        MemLib.writeMemory("godMode", "int", "1", codeFile);
+        MemLib.writeMemory("godMode", "int", "1", codeFile); //with ini file
+        MemLib.writeMemory("module.dll+0x12345678,0x12,0x34,0x56", "int", "1"); //without ini file
 
 ### **bool writeMove(string code, string type, string write, int moveQty, string file)**
 - Write to pointer/offset. Returns false on failure, returns true on success. Good for an array, like for a character's equipment inventory or something like that.
