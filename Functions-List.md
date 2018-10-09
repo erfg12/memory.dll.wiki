@@ -56,10 +56,10 @@
 
         InjectDLL("myFile.dll");
 
-### **ThreadStartClient(object obj)**
+### **void ThreadStartClient(string func, string name)**
 - An experimental function that creates a pipe between your program and the opened process to communicate through. This is used to trigger injected functions. Not for beginners.
 
-        Thread ClientThread = new Thread(() => ThreadStartClient("warp"));
+        Thread ClientThread = new Thread(() => ThreadStartClient("warp", "myThread"));
         ClientThread.Start();
 
 ### **string LoadCode(string name, string file)**
