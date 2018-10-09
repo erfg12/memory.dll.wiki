@@ -54,12 +54,12 @@
 ### **InjectDLL(String strDLLName)**
 - Inject a dll file in to the process. Only used to trigger internal functions. Not for beginners.
 
-        InjectDLL("myFile.dll");
+        MemLib.InjectDLL("myFile.dll");
 
 ### **void ThreadStartClient(string func, string name)**
 - An experimental function that creates a pipe between your program and the opened process to communicate through. This is used to trigger injected functions. Not for beginners.
 
-        Thread ClientThread = new Thread(() => ThreadStartClient("warp", "myThread"));
+        Thread ClientThread = new Thread(() => MemLib.ThreadStartClient("warp", "myThread"));
         ClientThread.Start();
 
 ### **string LoadCode(string name, string file)**
