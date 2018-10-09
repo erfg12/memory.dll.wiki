@@ -38,7 +38,7 @@
 
         MemLib.writeMemory("godMode", "int", "1", codeFile);
 
-**### **bool writeMove(string code, string type, string write, int moveQty, string file)****
+### **bool writeMove(string code, string type, string write, int moveQty, string file)**
 - Write to pointer/offset. Returns false on failure, returns true on success. Good for an array, like for a character's equipment inventory or something like that.
 
         for (int i = 0; i < 40; i++)
