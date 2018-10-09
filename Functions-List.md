@@ -54,13 +54,13 @@
 ### **InjectDLL(String strDLLName)**
 - Inject a dll file in to the process. Only used to trigger internal functions. Not for beginners.
 
-    InjectDLL("myFile.dll");
+        InjectDLL("myFile.dll");
 
 ### **ThreadStartClient(object obj)**
 - An experimental function that creates a pipe between your program and the opened process to communicate through. This is used to trigger injected functions. Not for beginners.
 
-    Thread ClientThread = new Thread(() => ThreadStartClient("warp"));
-    ClientThread.Start();
+        Thread ClientThread = new Thread(() => ThreadStartClient("warp"));
+        ClientThread.Start();
 
 ### **string LoadCode(string name, string file)**
 - Read the value in the .ini code file.
