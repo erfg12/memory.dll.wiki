@@ -23,6 +23,10 @@
 
 [Learn C#](http://learncs.org/)
 
+[Getting Started (C#)!](https://github.com/erfg12/memory.dll/wiki/How-To-Get-Started-(C%23))
+
+[Getting Started (VB.net)!](https://github.com/erfg12/memory.dll/wiki/How-To-Get-Started-(VB.NET))
+
 
 ***
 
