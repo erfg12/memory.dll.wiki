@@ -2,6 +2,8 @@ This example assumes you have several game clients all with the same process nam
 
 We will be building a ListView and storing our running game process IDs in the ListView. When the user has focus on a game window, the trainer's ListView selected item will switch to the currently focused game window process ID.
 
+Because the backgroundWorker speaks with some main thread UI elements we will have to use an invoke method. I recommend using the backgroundWorker RunWorkerAsync in the form's _Shown event function instead of the _Load event function because the _Load event can happen before the UI elements have loaded in, which would cause an error. For ease of use, I'm going to leave this example with the _Load event.
+
         private void Form1_Load(object sender, EventArgs e)
         {
             if (!backgroundWorker1.IsBusy)
