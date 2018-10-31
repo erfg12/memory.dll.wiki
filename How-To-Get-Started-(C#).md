@@ -1,5 +1,7 @@
 First, open Visual Studio and create a new C# application (Win Forms, Console or WPF).
 
+Adjust your Target framework to ".NET Framework 4.7.1". (Project > Properties > Application)
+
 Click Projects _(top tab)_ > Manage NuGet Packages... > Browse _(top tab)_ > Search for memory.dll
 
 Open the application's code view and add this to the very top of the code.
