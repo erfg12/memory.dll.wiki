@@ -12,4 +12,4 @@ You can use modules, pointers and/or offsets in your codes. Here are some exampl
     playerCurrentMP=0x905d00,0xc388,0x0004,0x11a8
     playerHeading=base+0x00505CE4,0x4C
 
-If you want to make reference to a codes.ini file that is in the same directory as your executable, make your codeFile  argument string: _Environment.CurrentDirectory + @"\codes.ini"_
+If you want to make reference to a codes.ini file that is in the same directory as your executable, make your codeFile  argument string: `Environment.CurrentDirectory + @"\codes.ini"`
