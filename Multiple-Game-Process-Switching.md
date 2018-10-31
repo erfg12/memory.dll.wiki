@@ -76,7 +76,7 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                 int selectedProc = Convert.ToInt32(procBox.SelectedItems[0]);
                 if (selectedProc > 0)
                 {
-                    Debug.WriteLine("Now changing processes to " + selectedProc + "...");
+                    Debug.WriteLine("Now changing process to " + selectedProc);
                     m.OpenProcess(selectedProc);
                     // we have now successfully swapped to another game process!
                 }
