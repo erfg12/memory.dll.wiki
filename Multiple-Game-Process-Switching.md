@@ -1,4 +1,4 @@
-This example assumes you have several game clients all with the same process name (Ex: WoW). 
+This example assumes you have several game clients all with the same process name (_Ex: WoW_). 
 
 We will be building a ListView for storing our running game process IDs, and a BackgroundWorker for our infinite loop for process open/close detection. When the user has focus on a game window, the trainer's ListView selected item will switch to the currently focused game window process ID.
 
