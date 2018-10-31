@@ -6,8 +6,7 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            if (!backgroundWorker1.IsBusy)
-                backgroundWorker1.RunWorkerAsync();
+            backgroundWorker1.RunWorkerAsync(); // start background worker, this should really be in the Form's Show event
         }
 
         private void backgroundWorker1_DoWork(object sender, DoWorkEventArgs e)
