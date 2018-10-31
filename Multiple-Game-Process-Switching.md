@@ -57,7 +57,7 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                     }
                 }
                 
-                // check if the game is currently active
+                // check if the game window is currently focused
                 string activeProc = GetActiveProcessID();
                 if (procBox.Items.Contains(activeProc))
                 { // our WoW proc list contains our active process ID
