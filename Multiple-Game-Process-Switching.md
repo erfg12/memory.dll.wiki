@@ -33,16 +33,6 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                     }
                 }
 
-                // check if the game is currently active
-                string activeProc = GetActiveProcessID();
-                if (procBox.Items.Contains(activeProc))
-                { // our WoW proc list contains our active process ID
-                    procBox.Invoke(new MethodInvoker(delegate
-                    {
-                        procBox.SelectedIndex = procBox.FindString(activeProc); // select it from our list
-                    }));
-                }
-
                 // store our procBox list in another list prior to removing the item from the procBox list to prevent an error
                 List<string> procBoxList = new List<string>();
                 foreach (string listItem in procBox.Items)
@@ -65,6 +55,16 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                         }));
                         Debug.WriteLine("procID " + listItem + " has been removed from the list.");
                     }
+                }
+                
+                // check if the game is currently active
+                string activeProc = GetActiveProcessID();
+                if (procBox.Items.Contains(activeProc))
+                { // our WoW proc list contains our active process ID
+                    procBox.Invoke(new MethodInvoker(delegate
+                    {
+                        procBox.SelectedIndex = procBox.FindString(activeProc); // select it from our list
+                    }));
                 }
             }
         }
