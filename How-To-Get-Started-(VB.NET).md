@@ -1,5 +1,7 @@
 First, open Visual Studio and create a new VB.Net application (Win Forms, Console or WPF).
 
+Adjust your Target framework to ".NET Framework 4.7.1". (Project > Properties > Application)
+
 Click Projects _(top menu item)_ > Manage NuGet Packages... > Browse _(top menu item)_ > Search for memory.dll
 
 Place Imports statement above Public Class.
