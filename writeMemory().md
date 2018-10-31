@@ -36,7 +36,7 @@ more info: [writing an ini file](https://github.com/erfg12/memory.dll/wiki/Writi
 
 > C# code
 
-    MemLib.writeMemory("health", "int", "100", "codes.ini");
+    MemLib.writeMemory("health", "int", "100", Environment.CurrentDirectory + @"\codes.ini");
 
 ### EXAMPLE MODULE+POINTER+OFFSET+OFFSET+OFFSET 
     MemLib.writeMemory("game.exe+0x006163DB,0x455,0x54,0xC455", "int", "100");
