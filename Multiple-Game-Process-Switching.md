@@ -66,8 +66,6 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                         Debug.WriteLine("procID " + listItem + " has been removed from the list.");
                     }
                 }
-                
-                System.Threading.Thread.Sleep(1000); // wait 1 second before checking again
             }
         }
         
