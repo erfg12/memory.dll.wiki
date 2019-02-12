@@ -2,7 +2,7 @@
 
 **code** = The memory address or INI file label.
 
-**type** = byte, bytes, float, int, string, long.
+**type** = byte, 2bytes, bytes, float, int, string, double or long
 
 **write** = must be in string format, but you can write whatever as long as the type is set.
 
