@@ -2,7 +2,7 @@
 You can substitute "string name" with your actual code and leave "string file" empty.
 
 ## EXAMPLES
-    float current_hp = MemLib.readFloat("gamedll_x64_rwdi.dll+0x007F94E8,0x18,0x18,0xF0,0xB0,6BC");
+    float current_hp = MemLib.readFloat("gamedll_x64_rwdi.dll+0x007F94E8,0x18,0x18,0xF0,0xB0,0x6BC");
     MessageBox.Show("My current HP is: " + current_hp.ToString()); //popup msg with 226.9341431
 <!-- tsk -->
     float current_hp = MemLib.readFloat("health", Environment.CurrentDirectory + @"\codes.ini"); //make a codes.ini file
