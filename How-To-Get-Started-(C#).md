@@ -22,7 +22,9 @@ Use [Task Manager](https://www.digitalcitizen.life/sites/default/files/img/apps_
 
 Now you can read or write to a specific memory pointer/offset using the external memory library.
 
-For more examples, please see the projects listed below.
+For more examples, please see the projects or video tutorial listed below.
+
+https://www.youtube.com/watch?v=OKJsbDDh5CE
 
 * https://github.com/erfg12/Game-Trainers
 
