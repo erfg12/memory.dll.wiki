@@ -29,6 +29,9 @@ Add the following to the form class:
             if (id == 1) { //our designated ID to execute
                 execFunction(); //our function to execute
             }
+            if (id == 2) { //our designated ID to execute
+                execSecondFunction(); //our second function to execute
+            }
         }
         base.WndProc(ref msg);
      }
@@ -38,7 +41,7 @@ In your form load or initialize function register the hotkey like so:
     public Form1()
     {
         RegisterHotKey(this.Handle, 1, 0x0002, '1'); //hold down CTRL (0x0002) and press 1 key, trigger ID 1 in WndProc
-        RegisterHotKey(this.Handle, 1, 0x0000, '1'); //second example. Just press 1 key, trigger same ID 1 in WndProc
+        RegisterHotKey(this.Handle, 2, 0x0000, '2'); //second example. Just press 2 key, trigger ID 2 in WndProc
     }
 
 Our execFunction(). This is just an example function, change it to whatever you want:
