@@ -28,6 +28,13 @@
 
 ***
 
+### Freeze Value
+more info: You can technically freeze a value. The FreezeValue function creates a thread with a loop that constantly writes the value to the address. This function uses the same arguments as the writeMemory function.
+
+    MemLib.FreezeValue(string address, string type, string value, string file = "")
+
+***
+
 ### EXAMPLE INI FILE 
 more info: [writing an ini file](https://github.com/erfg12/memory.dll/wiki/Writing-a-code-INI-file)
 > codes.ini
