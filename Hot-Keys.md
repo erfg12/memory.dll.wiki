@@ -49,3 +49,7 @@ Our execFunction(). This is just an example function, change it to whatever you 
     void execFunction() {
         MessageBox.Show("You pressed the hotkey!");
     }
+    
+    void execSecondFunction() {
+        MessageBox.Show("You pressed the 2nd hotkey!");
+    }
