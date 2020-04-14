@@ -1,3 +1,5 @@
+AoB scanning is very taxing on your computer as it uses Parallel Tasks. This creates as many threads as the computer can handle, so use it sparingly. If you're using this with a game trainer, I recommend using the optional parameters like start and end address regions to decrease the scan time.
+
 # Cheat Engine Example:
 
 ![](https://i.imgur.com/DqNarPP.png)
@@ -46,8 +48,8 @@ public async void SampleAoBScan()
         return;
     }
 
-    // start the AoB scan and store it in the variable AoBScanResults. This can take some time, so please wait...
-    IEnumerable<long> AoBScanResults = await MemLib.AoBScan("?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00", false, true);
+    // AoB scan and store it in AoBScanResults. We specify our start and end address regions to decrease scan time.
+    IEnumerable<long> AoBScanResults = await MemLib.AoBScan("0x01000000", "0x04000000", "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00", false, true);
 
     // get the first found address, store it in the variable SingleAoBScanResult
     long SingleAoBScanResult = AoBScanResults.FirstOrDefault();
