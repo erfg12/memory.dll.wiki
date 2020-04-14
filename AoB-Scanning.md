@@ -23,7 +23,7 @@ public async Task<IEnumerable<long>> AoBScan(string search, bool writable = fals
 public async Task<IEnumerable<long>> AoBScan(long start, long end, string search, bool writable = false, bool executable = true, string file = "")
 ```
 
-# .ini File Example
+# .ini File Example (optional)
 _codes.ini file:_
 
     [codes]
