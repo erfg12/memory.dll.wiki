@@ -49,7 +49,7 @@ public async void SampleAoBScan()
     }
 
     // AoB scan and store it in AoBScanResults. We specify our start and end address regions to decrease scan time.
-    IEnumerable<long> AoBScanResults = await MemLib.AoBScan("0x01000000", "0x04000000", "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00", false, true);
+    IEnumerable<long> AoBScanResults = await MemLib.AoBScan(0x01000000, 0x04000000, "?? ?? ?? ?5 ?? ?? 5? 00 ?? 00 00 00 ?? 00 50 00", false, true);
 
     // get the first found address, store it in the variable SingleAoBScanResult
     long SingleAoBScanResult = AoBScanResults.FirstOrDefault();
