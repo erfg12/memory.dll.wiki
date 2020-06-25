@@ -29,9 +29,11 @@
 ***
 
 ### Freeze Value
-more info: You can technically freeze a value. The FreezeValue function creates a thread with a loop that constantly writes the value to the address. This function uses the same arguments as the writeMemory function.
+more info: The FreezeValue function creates a thread with a loop that constantly writes the value to the address. This function uses the same arguments as the writeMemory function. UnFreezeValue will remove the address from the loop.
 
     MemLib.FreezeValue(string address, string type, string value, string file = "")
+
+    MemLib.UnFreezeValue(string address)
 
 ***
 
