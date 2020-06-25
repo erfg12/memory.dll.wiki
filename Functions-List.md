@@ -48,6 +48,13 @@
             MemLib.writeMove("item_slot1_qty", "byte", "99", sNum, codeFile);
         }
 
+### **Freeze Value**
+- The FreezeValue function creates a thread with a loop that constantly writes the value to the address. This function uses the same arguments as the writeMemory function. UnFreezeValue will remove the address from the loop.
+
+    MemLib.FreezeValue(string address, string type, string value, string file = "")
+
+    MemLib.UnFreezeValue(string address)
+
 ### **Read Memory**
 - There are lots of different functions to use to read memory. Use this wiki page https://github.com/erfg12/memory.dll/wiki/Read-Memory-Functions
 
