@@ -69,4 +69,4 @@ public async void SampleAoBScan()
     // Ex: write to our first found address - https://github.com/erfg12/memory.dll/wiki/writeMemory
     MemLib.writeMemory(SingleAoBScanResult.ToString("X"), "float", "100.0");
 }
-```
+``
