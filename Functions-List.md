@@ -16,6 +16,9 @@
 ### **void closeProcess()**
 - Triggers the CloseHandle function. This is not required when making a trainer.
 
+### **bool ChangeProtection(string code, MemoryProtection newProtection, out MemoryProtection oldProtection, string file = "")**
+- Change protection on address.
+
 ### **string sanitizeString(string str)**
 - Removes anything from a string that is NOT between ASCII 32 and 126. See http://www.dotnetperls.com/ascii-table for ASCII numbers.
 
