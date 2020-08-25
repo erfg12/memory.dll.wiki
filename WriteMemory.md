@@ -36,6 +36,7 @@ more info: The FreezeValue function creates a thread with a loop that constantly
     MemLib.UnFreezeValue(string address)
 
 ### Change Protection
+More Info: Cheat Engine memory browse will show you if the section of memory is write protected. If it is, we can use this function to remove the write protection.
     MemLib.ChangeProtection(string code, MemoryProtection newProtection, out MemoryProtection oldProtection, string file = "")
 
 ***
