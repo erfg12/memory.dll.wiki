@@ -35,6 +35,9 @@ more info: The FreezeValue function creates a thread with a loop that constantly
 
     MemLib.UnFreezeValue(string address)
 
+### Change Protection
+    MemLib.ChangeProtection(string code, MemoryProtection newProtection, out MemoryProtection oldProtection, string file = "")
+
 ***
 
 ### EXAMPLE INI FILE 
