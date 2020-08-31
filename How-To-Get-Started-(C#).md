@@ -1,6 +1,6 @@
 First, open Visual Studio and create a new C# application (Win Forms, Console or WPF).
 
-Compile Memory.dll and add reference to it. `Right click on project > Add > Reference`
+Compile Memory.dll and add reference to it. `Project > Add Reference`
 
 Or, add Memory.cs file to your source code.
 
