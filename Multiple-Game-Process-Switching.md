@@ -1,17 +1,12 @@
-This example assumes you have several game clients all with the same process name (_Ex: WoW_) and want to switch to the currently in focus game to open/read/write to. This is useful if you plan on multi-boxing but only need to apply code alterations or reading game info if you're playing in that current window.
+These examples assumes you have several game clients all with the same process name (_Ex: WoW_)
 
-We will be building a ListView (_Ex: procBox_) for storing our running game process IDs, and a BackgroundWorker (_Ex: BackgroundWorker1_) for our infinite loop for process open/close detection. When the user has focus on a game window, the trainer's ListView selected item will switch to the currently focused game window process ID.
+# Example 1
+### Read/Write to a selected process in a list.
+Build a ListView (_Ex: procBox_) for storing our running game process IDs, and an infinite loop for dynamic list updating.
 
-Because the backgroundWorker speaks with some main thread UI elements we will have to use an invoke method.
-
-        private void Form1_Load(object sender, EventArgs e)
-        {
-            backgroundWorker1.RunWorkerAsync(); // start background worker, this should really be in the Form's Shown event
-        }
-
-        private void backgroundWorker1_DoWork(object sender, DoWorkEventArgs e)
-        {
-            while (true) // infinite loop
+```CSharp
+            // infinite loop, do this in a different thread. Maybe in a background worker.
+            while (true)
             {
                 Process[] processlist = Process.GetProcesses();
 
@@ -23,13 +18,10 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                     {
                         m.OpenProcess(theprocess.Id); // open for reading
                         Debug.WriteLine("procID " + theprocess.Id.ToString() + " has been added to the list.");
-                        if (m.readString("0x12345678", "", 6).Contains("1.12.1"))
-                        { // check if it's actually a vanilla WoW 1.12.1 client
-                            procBox.Invoke(new MethodInvoker(delegate
-                            {
-                                procBox.Items.Add(theprocess.Id.ToString()); // _SelectedIndexChanged will do the rest
-                            }));
-                        }
+                        procBox.Invoke(new MethodInvoker(delegate
+                        {
+                            procBox.Items.Add(theprocess.Id.ToString()); // _SelectedIndexChanged will do the rest
+                        }));
                     }
                 }
 
@@ -56,19 +48,10 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                         Debug.WriteLine("procID " + listItem + " has been removed from the list.");
                     }
                 }
-                
-                // check if the game window is currently focused
-                string activeProc = GetActiveProcessID();
-                if (procBox.Items.Contains(activeProc))
-                { // our WoW proc list contains our focused window process ID
-                    procBox.Invoke(new MethodInvoker(delegate
-                    {
-                        procBox.SelectedIndex = procBox.FindString(activeProc); // select it from our list
-                    }));
-                }
+                System.Threading.Thread.Sleep(1000);
             }
-        }
-        
+
+        // If the listview selected item changes, swap the process
         private void procBox_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (procBox.Items.Count > 0 && procBox.SelectedItems.Count > 0)
@@ -79,7 +62,65 @@ Because the backgroundWorker speaks with some main thread UI elements we will ha
                     Debug.WriteLine("Now changing process to " + selectedProc);
                     m.OpenProcess(selectedProc);
                     // we have now successfully swapped to another game process!
+                    // use m.theProc to reference the newly selected process.
                 }
             }
-
         }
+```
+
+# Example 2
+### Read/write to ALL processes with the same name
+
+```CSharp
+    // infinite loop, do this in a different thread. Maybe in a background worker.
+    while (true)
+            {
+                Process[] processlist = Process.GetProcesses();
+
+                // check for new processes to add to our list
+                foreach (Process theprocess in processlist)
+                {
+                    // only add processes that are not currently in the list
+                    if (theprocess.ProcessName == "WoW")
+                    {
+                        m.OpenProcess(theprocess.Id); // open for reading
+                        // place your read/write functions here.
+                    }
+                }
+            }
+```
+
+# Example 3
+### Read/write to game window that is curently in focus
+
+```CSharp
+    using System.Runtime.InteropServices;
+
+    [DllImport("user32.dll")]
+    private static extern IntPtr GetForegroundWindow();
+
+    string GetActiveProcessID()
+        {
+            IntPtr hwnd = GetForegroundWindow();
+            uint pid;
+            GetWindowThreadProcessId(hwnd, out pid);
+            return pid.ToString();
+        }
+
+    // infinite loop, do this in a different thread. Maybe in a background worker.
+    while (true)
+            {
+                Process[] processlist = Process.GetProcesses();
+                string activeProc = GetActiveProcessID();
+
+                // iterate through all our processes
+                foreach (Process theprocess in processlist)
+                {
+                    string activeProc = GetActiveProcessID();
+                    if (theprocess.Id == activeProc && theprocess.ProcessName == "WoW")
+                    { // our WoW proc list contains our focused window process ID
+                        // place your read/write functions here
+                    }
+                }
+            }
+```
