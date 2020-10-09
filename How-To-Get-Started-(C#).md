@@ -1,34 +1,24 @@
-First, open Visual Studio and create a new C# application (Win Forms, Console or WPF).
+## Add Memory.dll
+1. Compile Memory.dll and add reference to it. `Project > Add Reference`. 
+2. Add the NuGet package [System.Security.Principal.Windows](https://www.nuget.org/packages/system.security.principal.windows/).
+3. [Raise application privileges to administrative level.](https://github.com/erfg12/memory.dll/wiki/Administrative-Privileges)
 
-Compile Memory.dll and add reference to it. `Project > Add Reference`
-
-Or, add Memory.cs file to your source code.
-
+## Building Our Trainer
 Open the application's code view and add this to the very top of the code.
 
     using Memory;
 
-Inside your namespace > class brackets add the following.
+Inside your `namespace` > `class` brackets add the following:
 
     public Mem MemLib = new Mem();
 
-[Raise application privileges to administrative level.](https://github.com/erfg12/memory.dll/wiki/Administrative-Privileges)
-
 Now open the process for read/write using the following code in whichever function you want. 
 
-Use [Task Manager](https://www.digitalcitizen.life/sites/default/files/img/apps_64bit/32vs64bit2.png) > [Details](https://www.digitalcitizen.life/sites/default/files/img/apps_64bit/32vs64bit3.png) to find the specific GAME_NAME. Example: World of Warcraft is WoW.
+Use `Task Manager` > `Details (tab)` to find the specific GAME_NAME. Example: World of Warcraft is WoW.
 
     MemLib.OpenProcess("GAME_NAME");
 
 Now you can read or write to a specific memory pointer/offset using the external memory library.
-
-For more examples, please see the projects or video tutorial listed below.
-
-https://www.youtube.com/watch?v=OKJsbDDh5CE
-
-* https://github.com/erfg12/Game-Trainers
-
-![https://erfg12.github.io/memory.dll/nugest_browse.png](https://erfg12.github.io/memory.dll/nugest_browse.png)
 
 ![https://erfg12.github.io/memory.dll/processes.png](https://erfg12.github.io/memory.dll/processes.png)
 
