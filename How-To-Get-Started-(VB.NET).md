@@ -1,8 +1,12 @@
-First, open Visual Studio and create a new VB.Net application (Win Forms, Console or WPF).
+## Add Memory.dll
+1. Compile Memory.dll and add reference to it. `Project > Add Reference`. 
+2. Add the NuGet package [System.Security.Principal.Windows](https://www.nuget.org/packages/system.security.principal.windows/).
+3. [Raise application privileges to administrative level.](https://github.com/erfg12/memory.dll/wiki/Administrative-Privileges).
+4. Make sure your project trainer matches your game's platform. If you need x64, uncheck prefer 32bit when using `Any CPU`.
 
-Adjust your Target framework to ".NET Framework 4.7.1". (Project > Properties > Application)
+    _Example: x86 game = x86 trainer, x64 game = x64 trainer._
 
-Click Projects _(top menu item)_ > Manage NuGet Packages... > Browse _(top menu item)_ > Search for memory.dll
+## Building Our Trainer
 
 Place Imports statement above Public Class.
 ```vb.net
@@ -12,8 +16,6 @@ Create a namespace for Mem in your class.
 ```vb.net
 Dim m As New Memory.Mem
 ```
-
-Then, [Raise app privileges to administrative level.](https://github.com/erfg12/memory.dll/wiki/Administrative-Privileges)
 
 Next, open the game's process with Openprocess() and locate the process ID with getProcIDFromName(). You can find the game name with Task Manager in the Details tab. 
 
