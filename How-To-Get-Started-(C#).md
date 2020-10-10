@@ -1,7 +1,10 @@
 ## Add Memory.dll
 1. Compile Memory.dll and add reference to it. `Project > Add Reference`. 
 2. Add the NuGet package [System.Security.Principal.Windows](https://www.nuget.org/packages/system.security.principal.windows/).
-3. [Raise application privileges to administrative level.](https://github.com/erfg12/memory.dll/wiki/Administrative-Privileges)
+3. [Raise application privileges to administrative level.](https://github.com/erfg12/memory.dll/wiki/Administrative-Privileges).
+4. Make sure your project trainer matches your game's platform. If you need x64, uncheck prefer 32bit when using `Any CPU`.
+
+    _Example: x86 game = x86 trainer, x64 game = x64 trainer._
 
 ## Building Our Trainer
 Open the application's code view and add this to the very top of the code.
