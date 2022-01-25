@@ -69,7 +69,7 @@ _Example of a uint:_ 0 to 4294967295
 - Read address in new thread loop, update UI with memory value.
 - Ex: `BindToUI("0x12345678,0x02,0x05", v => this.Invoke((MethodInvoker) delegate { name_label.Text = v; }));`
 
-**T ReadMemory<T>(string address, string file = "")**
+**T ReadMemory\<T\>(string address, string file = "")**
 - Generic method for reading memory values.
 - Ex: `ReadMemory<string>("0x12345678,0x02,0x05"); // read a string address`
 
