@@ -65,7 +65,7 @@ _Example of a uint:_ 0 to 4294967295
 **int readUIntPtr(UIntPtr code)**
 - Read an integer value from a pointer that is not stored in a file.
 
-**void BindToUI(string address, Action<string> UIObject, string file = "")
+**void BindToUI(string address, Action<string> UIObject, string file = "")**
 - Read address in new thread loop, update UI with memory value.
 
 **AoB Scanning (Array of Byte)**
