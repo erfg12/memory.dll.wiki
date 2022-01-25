@@ -71,7 +71,7 @@ _Example of a uint:_ 0 to 4294967295
 
 **T ReadMemory<T>(string address, string file = "")**
 - Generic method for reading memory values.
-- Ex: `ReadMemory<string>("0x12345678,0x02,0x05") // read a string address`
+- Ex: `ReadMemory<string>("0x12345678,0x02,0x05"); // read a string address`
 
 **AoB Scanning (Array of Byte)**
 - Find address by an array of bytes. [Visit the AoB-Scanning page](https://github.com/erfg12/memory.dll/wiki/AoB-Scanning)
