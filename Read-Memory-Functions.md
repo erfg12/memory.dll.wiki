@@ -67,6 +67,11 @@ _Example of a uint:_ 0 to 4294967295
 
 **void BindToUI(string address, Action<string> UIObject, string file = "")**
 - Read address in new thread loop, update UI with memory value.
+- Ex: `BindToUI("0x12345678,0x02,0x05", v => this.Invoke((MethodInvoker) delegate { this.name_label.Text = v; }));`
+
+**T ReadMemory<T>(string address, string file = "")**
+- Generic method for reading memory values.
+- Ex: `ReadMemory<string>("0x12345678,0x02,0x05")`
 
 **AoB Scanning (Array of Byte)**
-- Find address. [Visit the AoB-Scanning page](https://github.com/erfg12/memory.dll/wiki/AoB-Scanning)
+- Find address by an array of bytes. [Visit the AoB-Scanning page](https://github.com/erfg12/memory.dll/wiki/AoB-Scanning)
